@@ -95,7 +95,7 @@ redirect_from:
 
 <ul class="news-list" role="region" aria-label="News updates" tabindex="0">
   <li class="news-item">
-    <span class="honor-date news-date">2026.11</span>
+    <span class="honor-date news-date">2026.12</span>
     <span class="news-text"> <strong>National Scholarship (Ph.D).</strong> Honored with this award at Undergraduate, Master and Ph.D stages </span>
   </li>
   <li class="news-item">
@@ -278,7 +278,7 @@ redirect_from:
     <ul class="honor-list honor-list--simple">
 
       <li>
-        <span class="honor-date">2026.11</span>
+        <span class="honor-date">2026.12</span>
         <span>National Scholarship (Ph.D)</span>
       </li>
       
