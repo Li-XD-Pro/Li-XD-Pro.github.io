@@ -14,7 +14,7 @@ redirect_from:
   <div class="home-hero__intro">
 
     <p class="home-summary">
-    I am a second-year Ph.D. student at the Service Robotics Laboratory, School of Control Science and Engineering, Shandong University. My research centers on long-horizon mobile manipulation for home service robots.
+    I am a second-year Ph.D. student at School of Control Science and Engineering, Shandong University, advised by Prof. Guohui Tian. My research centers on long-horizon loco-manipulation for home service robots.
     </p>
 
   </div>
