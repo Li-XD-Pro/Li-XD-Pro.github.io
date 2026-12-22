@@ -14,13 +14,7 @@ redirect_from:
   <div class="home-hero__intro">
 
     <p class="home-summary">
-      I am a Ph.D student in the Service Robotics Laboratory at the School of Control Science and Engineering,
-      Shandong University, advised by Prof. Guohui Tian. My research focuses on service robots, embodied
-      intelligence, and long-horizon task planning.
-    </p>
-    <p class="home-summary">
-      I am especially interested in building the robot brain: improving planning, navigation, and manipulation
-      capabilities so robots can provide more intelligent assistance.
+    I am a second-year Ph.D. student at the Service Robotics Laboratory, School of Control Science and Engineering, Shandong University. My research centers on long-horizon mobile manipulation for home service robots.
     </p>
 
   </div>
@@ -94,6 +88,10 @@ redirect_from:
 </div>
 
 <ul class="news-list" role="region" aria-label="News updates" tabindex="0">
+  <li class="news-item">
+    <span class="honor-date news-date">2026.12</span>
+    <span class="news-text"> Invited talk at the <a href="https://mp.weixin.qq.com/s/w7nSsHgdo-nKOS9RahonDw" target="_blank"><strong>CAAI Young Scientist Conference PhD Student Forum</strong></a>. </span>
+  </li>
   <li class="news-item">
     <span class="honor-date news-date">2026.12</span>
     <span class="news-text"> <strong>National Scholarship (Ph.D).</strong> Honored with this award at Undergraduate, Master and Ph.D stages </span>
