@@ -316,7 +316,7 @@ redirect_from:
 
   <li>
     <span class="honor-date">2023.09 - Present,</span>
-    <span>Ph.D., Shandong University, Jinan, China.</span>
+    <span>Ph.D, Shandong University, Jinan, China.</span>
   </li>
 
   <li>
