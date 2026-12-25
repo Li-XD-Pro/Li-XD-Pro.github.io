@@ -241,7 +241,7 @@ redirect_from:
       <li>
         <span class="honor-date">2026.10</span>
         <span>
-          Young Science and Technology Talent Cultivation Program (Doctoral Student Special Plan)
+          Young Science and Technology Talent Cultivation Program (Ph.D Student Special Plan)
         </span>
       </li>
       
