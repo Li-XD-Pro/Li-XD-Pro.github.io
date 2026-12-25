@@ -90,7 +90,7 @@ redirect_from:
 <ul class="news-list" role="region" aria-label="News updates" tabindex="0">
   <li class="news-item">
     <span class="honor-date news-date">2026.12</span>
-    <span class="news-text"> Invited talk at the <a href="https://mp.weixin.qq.com/s/w7nSsHgdo-nKOS9RahonDw" target="_blank"><strong>CAAI Young Scientist Conference PhD Student Forum</strong></a>. </span>
+    <span class="news-text"> Invited talk at the <a href="https://mp.weixin.qq.com/s/w7nSsHgdo-nKOS9RahonDw" target="_blank"><strong>CAAI Young Scientist Conference Ph.D Student Forum</strong></a>. </span>
   </li>
   <li class="news-item">
     <span class="honor-date news-date">2026.12</span>
