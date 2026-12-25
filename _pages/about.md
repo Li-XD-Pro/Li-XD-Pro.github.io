@@ -341,7 +341,7 @@ redirect_from:
 
 <ul class="service-list service-list--simple">
   <li>
-    <span>Journal Reviewer: <strong>TRO, TNNLS, TIE, TMM, KBS</strong> </span>
+    <span>Journal Reviewer: <strong>TRO, TPAMI, TNNLS, TIE, TMM, KBS</strong> </span>
   </li>
 
 
