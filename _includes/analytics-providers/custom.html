@@ -1,3 +1,40 @@
-<!-- start custom analytics snippet -->
 
-<!-- end custom analytics snippet -->
+<!-- Academic Homepage Analytics -->
+<script>
+(function () {
+    if (location.origin !== 'https://li-xd-pro.github.io') return;
+
+    if (navigator.doNotTrack === '1' ||
+        navigator.globalPrivacyControl === true) return;
+
+    if (!window.crypto || !crypto.randomUUID) return;
+
+    var ref = '';
+
+    try {
+        if (document.referrer) {
+            ref = new URL(document.referrer).origin;
+        }
+    } catch (e) {}
+
+    var payload = JSON.stringify({
+        id: crypto.randomUUID(),
+        path: location.pathname,
+        ref: ref
+    });
+
+    fetch(
+        'https://academic-analytics.lix994615.workers.dev/collect',
+        {
+            method: 'POST',
+            mode: 'cors',
+            credentials: 'omit',
+            keepalive: true,
+            headers: {
+                'Content-Type': 'text/plain;charset=UTF-8'
+            },
+            body: payload
+        }
+    ).catch(function () {});
+})();
+</script>
